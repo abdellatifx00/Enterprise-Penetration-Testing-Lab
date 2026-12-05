@@ -53,6 +53,8 @@ The final report contains **13 assessment phases** and **seven rated findings**:
 
 ## Documentation
 
+- [Assessment phases — 13 individual write-ups](docs/phases/README.md)
+
 - **[Full technical assessment report (PDF)](docs/Enterprise_AD_Assessment_Public.pdf)** — 94 pages, including the original lab exhibits with external authorization material excluded.
 
 - [Network architecture and technical documentation](docs/README.md)
