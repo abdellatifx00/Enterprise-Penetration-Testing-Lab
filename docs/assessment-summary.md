@@ -23,7 +23,7 @@ An evidence-led methodology distinguished directly observed results, reported ev
 | Privileged service integrity | A privileged service executable had excessive write permissions; service execution identity was observed. | E050, E191, E192 |
 | Domain impact | A domain-controller session and privileged test-account group memberships were recorded. | E010, E014 |
 
-Evidence identifiers refer to the original private assessment report, not to files currently published in this repository.
+Evidence identifiers refer to the assessment report; see the [publication copy (PDF)](Enterprise_AD_Assessment_Public.pdf). Selected external cloud authorization exhibits are excluded.
 
 ## Findings
 
@@ -41,4 +41,4 @@ See [Security findings and remediation](security-findings.md) for the seven rate
 
 The assessment documented significant weaknesses in application input handling, identity hygiene, and administrative tier isolation. The report proposes prioritized remediation and verification checks. These are recommendations, not claims that remediation has already been implemented.
 
-**Source:** Enterprise AD Unified Assessment, December 2026, pp. 3–15 and 85–93 (private project report).
+**Source:** [Enterprise AD Unified Assessment, December 2026](Enterprise_AD_Assessment_Public.pdf), pp. 3–15 and 85–93.
