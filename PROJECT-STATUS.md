@@ -30,6 +30,7 @@
 ## Final deliverables
 
 - [x] Produce final technical assessment report with evidence and limitations.
+- [x] Upload the [publication copy of the report](docs/Enterprise_AD_Assessment_Public.pdf) to the documentation branch.
 - [x] Publish a portfolio-oriented assessment summary and rated findings.
 - [x] Document remediation priorities and verification checks.
 - [ ] Review and sanitize additional screenshots before public release.
@@ -37,4 +38,4 @@
 
 ## Update policy
 
-Tasks are marked complete only when supported by the project report. Potential risks and unverified claims are distinguished from demonstrated outcomes. The original report remains private pending sanitization.
+Tasks are marked complete only when supported by the project report. Potential risks and unverified claims are distinguished from demonstrated outcomes. The original report is retained separately; the publication copy is linked above.
