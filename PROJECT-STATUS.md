@@ -24,6 +24,7 @@
 - [x] Assess delegation and administrative tier isolation.
 - [x] Document privileged-service integrity weaknesses.
 - [x] Record domain-controller access and privileged test-account membership.
+- [x] Record participant-reported selective DCSync outcome.
 - [ ] Independently verify Active Directory secret replication (DCSync).
 - [ ] Independently verify protected-object security descriptor propagation.
 
