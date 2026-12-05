@@ -2,6 +2,8 @@
 
 ## Documentation index
 
+- [Assessment phases — 13 individual write-ups](phases/README.md)
+
 - **[Full technical assessment report (PDF)](Enterprise_AD_Assessment_Public.pdf)**
 
 - [Final assessment summary](assessment-summary.md)
