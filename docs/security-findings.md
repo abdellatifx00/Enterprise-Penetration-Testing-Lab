@@ -12,6 +12,10 @@ The December 2026 assessment uses qualitative lab impact ratings rather than num
 | F06 | High | Sensitive information in legacy backup documentation | Internal documentation exposed a usable service identity. | Remove credential hints, rotate credentials, restrict share access, remove unnecessary interactive logon rights. | Test authorized backup functions and denied interactive access. |
 | F07 | Informational | Public staff directory supported account identification | Public information reduced uncertainty about directory usernames. | Review business need for public staff information and monitor repeated account-validation attempts. | Review published data and authentication telemetry. |
 
+## Additional observation: insecure file upload
+
+The project participant clarified that insecure file upload provided initial reverse-shell access. The original report documents the attachment interface and a web-origin session but does not independently link the two. This clarification is not a newly rated finding; the original seven-finding severity breakdown is unchanged. Review server-side upload validation, non-executable storage and processing isolation.
+
 ## Additional remediation priorities
 
 - Review privileged group membership and protected-object permissions against an approved baseline.
