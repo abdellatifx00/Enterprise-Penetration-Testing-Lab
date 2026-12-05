@@ -14,7 +14,7 @@
 
 - [x] Assess exposed web services and application inputs.
 - [x] Document demonstrated operating-system command execution.
-- [x] Record web-origin access and its evidence limitations.
+- [x] Record web-origin reverse-shell access through participant-reported insecure file upload, distinguishing it from the diagnostic command injection finding.
 - [x] Document findings, impact and remediation recommendations.
 
 ## Phase 2: Internal Network and Active Directory Assessment
