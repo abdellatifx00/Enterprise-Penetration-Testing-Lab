@@ -53,6 +53,8 @@ The final report contains **13 assessment phases** and **seven rated findings**:
 
 ## Documentation
 
+- **[Full technical assessment report (PDF)](docs/Enterprise_AD_Assessment_Public.pdf)** — 94 pages, including the original lab exhibits with external authorization material excluded.
+
 - [Network architecture and technical documentation](docs/README.md)
 - [Final assessment summary](docs/assessment-summary.md)
 - [Security findings and remediation](docs/security-findings.md)
@@ -62,4 +64,4 @@ The final report contains **13 assessment phases** and **seven rated findings**:
 
 ## Disclaimer
 
-This project was conducted in an isolated, authorized educational lab. The public repository focuses on validated observations and defensive recommendations. Raw credentials, authentication tokens, exploit payloads, and sensitive report exhibits are not included in this update.
+This project was conducted in an isolated, authorized educational lab. The public repository focuses on validated observations and defensive recommendations. The accompanying report documents an intentionally vulnerable virtual lab; external cloud authorization material has been excluded from the publication copy.
