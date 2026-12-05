@@ -14,7 +14,7 @@ E008–E015, E046–E054; pp. 85–91. See the [technical assessment report](../
 
 ## Verification limits
 
-The reviewed test source used fixed values, so DCSync was not independently verified. Successful-session credential provenance and security descriptor propagation remain unverified.
+The project participant reports successful selective DCSync targeting two lab accounts. The reviewed test source used fixed values, so DCSync was not independently verified by the supplied exhibits. Successful-session credential provenance and security descriptor propagation remain unverified.
 
 ## Security implications and remediation
 
