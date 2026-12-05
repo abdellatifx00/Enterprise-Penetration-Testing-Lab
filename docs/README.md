@@ -1,54 +1,43 @@
-
 # Technical Documentation
 
-This directory contains detailed documentation covering the lab architecture, environment setup, penetration testing methodology, findings, and remediation recommendations.
+## Documentation index
+
+- [Final assessment summary](assessment-summary.md)
+- [Security findings and remediation](security-findings.md)
+- [Project status](../PROJECT-STATUS.md)
+- [Original network topology](../screenshots/Network_Diagram%20.png)
 
 ## Network Architecture
 
-The lab uses pfSense to connect and control traffic between three network segments.
+The lab uses pfSense to route between three isolated lab network segments.
 
 ```mermaid
 flowchart TB
-    K["Kali Linux<br/>Penetration Testing<br/>10.10.20.50"]
+    K["Kali Linux — Assessment workstation"]
     FW["pfSense Firewall"]
-    WEB["Ubuntu Server<br/>OWASP Juice Shop<br/>10.10.30.10"]
-    DC["Windows Server 2022<br/>Internal Network"]
-    CLIENT["Windows 10 Client<br/>Internal Network"]
-
-    K ---|"Pentest LAN<br/>10.10.20.0/24"| FW
-    FW ---|"Web LAN / DMZ<br/>10.10.30.0/24"| WEB
-    FW ---|"Internal LAN<br/>10.10.10.0/24"| DC
+    WEB["Ubuntu — Nginx, Juice Shop, staff portal"]
+    DC["DC01 — Active Directory"]
+    MEM["Member server"]
+    CLIENT["Support and administrative workstations"]
+    K ---|"Pentest LAN"| FW
+    FW ---|"Web LAN / DMZ"| WEB
+    FW ---|"Corporate LAN"| DC
+    DC --- MEM
     DC --- CLIENT
 ```
 
-**Important:** This diagram represents the intended logical architecture. Firewall enforcement, domain configuration, and connectivity must be independently validated before treating the diagram as proof of those controls.
-
-
-
-
 ## Network Design Rationale
 
-The lab separates the penetration-testing environment, web-facing systems, and internal enterprise systems into distinct network segments.
+| Segment | Subnet | Gateway | Purpose |
+| --- | --- | --- | --- |
+| Pentest LAN | 10.10.20.0/24 | 10.10.20.1 | Assessment workstation |
+| Web LAN / DMZ | 10.10.30.0/24 | 10.10.30.1 | Web application infrastructure |
+| Corporate LAN | 10.10.10.0/24 | 10.10.10.1 | Domain services, member server and administrative workstations |
 
-### Network Segments
+The corporate directory uses the isolated lab domain org.local. The logical diagram describes intended architecture, not proof of the enforcement of every firewall rule.
 
-| Segment | Subnet | Purpose |
-|---|---|---|
-| Internal LAN | 10.10.10.0/24 | Windows Server and Windows client environment |
-| Pentest LAN | 10.10.20.0/24 | Kali Linux security testing environment |
-| Web LAN / DMZ | 10.10.30.0/24 | Intended location for the Ubuntu web server and OWASP Juice Shop |
+## Assessment scope
 
-### Firewall Role
+The final report covers web application security, internal network reachability, directory identity and authentication, and Windows privilege and tier isolation. Observed connectivity is specific to the test position, destination, protocol and time.
 
-pfSense serves as the central firewall for the lab. Its role is to control traffic between the network segments and provide a foundation for testing network isolation and access restrictions.
-
-### Security Testing Objectives
-
-- Verify connectivity between the intended systems.
-- Determine which services are reachable from each segment.
-- Evaluate whether firewall rules enforce the intended network boundaries.
-- Assess whether a compromised web-facing system could reach internal services.
-- Document findings and recommend mitigations.
-
-Firewall behavior and access restrictions will be recorded only after they have been tested and verified.
-
+The original assessment evidence is retained separately. This public documentation provides a summary of findings and recommended remediation without publishing sensitive raw evidence.
