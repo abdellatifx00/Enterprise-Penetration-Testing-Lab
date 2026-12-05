@@ -23,4 +23,4 @@ The December 2026 assessment uses qualitative lab impact ratings rather than num
 
 These are recommended corrective actions from the assessment. Remediation implementation and retesting are not established by the supplied report.
 
-**Source:** Enterprise AD Unified Assessment, pp. 8–14 and 92–93 (private project report).
+**Source:** [Enterprise AD Unified Assessment](Enterprise_AD_Assessment_Public.pdf), pp. 8–14 and 92–93.
