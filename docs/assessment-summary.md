@@ -34,7 +34,7 @@ See [Security findings and remediation](security-findings.md) for the seven rate
 - The project participant clarified that insecure file upload, rather than the diagnostic command injection, provided the initial reverse shell. The original captures do not independently establish the causal link.
 - Network observations establish reachability for tested services, not the exact historical firewall-rule decisions.
 - A domain-controller session and privileged group membership are documented, but the credential provenance for the successful session is unverified.
-- The service test source used fixed output values; its output does not independently demonstrate DCSync or extraction of directory secrets.
+- The project participant reports successful selective DCSync targeting two lab accounts. The service test source in the supplied report used fixed output values; the report therefore does not independently demonstrate replication or secret provenance.
 - A protected-object description edit does not establish security descriptor propagation.
 
 ## Outcome
