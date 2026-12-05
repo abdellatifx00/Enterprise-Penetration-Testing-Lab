@@ -34,7 +34,7 @@ The diagram represents the logical lab architecture, not independent proof of fi
 
 | Area | Result |
 | --- | --- |
-| Web application security | Server-side command execution was demonstrated in a diagnostic feature. |
+| Web application security | OS command injection was demonstrated in a diagnostic feature. The project participant reports that insecure file upload provided the initial reverse-shell access. |
 | Network security | Internal service reachability was documented. |
 | Active Directory security | Weak authentication settings, service-account exposure and delegated-access risks were identified. |
 | Administrative tiers | Higher-tier credential exposure and excessive privileged-service file permissions were documented. |
