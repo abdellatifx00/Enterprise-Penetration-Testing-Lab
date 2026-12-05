@@ -1,94 +1,69 @@
-
 # Enterprise Network, Web Application & Active Directory Penetration Testing Lab
+
+**DEPI — Vulnerability Analyst and Penetration Tester | December 2026**
 
 ## Overview
 
-This project focuses on building an integrated enterprise-style environment to practice penetration testing across web applications, network infrastructure, and Active Directory.
+An end-to-end security assessment of an isolated enterprise-style environment integrating web applications, network infrastructure, and Active Directory. The project examines how weaknesses across separate security boundaries can combine to affect an organization's security posture.
 
-Using VirtualBox, pfSense, Windows Server, Windows client systems, Ubuntu Server, and OWASP Juice Shop, the lab is designed to simulate a realistic environment where different systems and security boundaries can be assessed together.
-
-The objective is to understand how vulnerabilities and misconfigurations across multiple layers can affect an organization's security posture.
+**Status:** Lab deployment and assessment completed; remediation recommendations documented. See [project status](PROJECT-STATUS.md).
 
 ## Lab Architecture
 
-The environment is designed around three main network segments:
+The environment uses Oracle VirtualBox and pfSense to separate three network segments:
 
-- **Internal Network:** Windows Server and Windows client systems representing the enterprise environment.
-- **Penetration Testing Network:** Kali Linux for reconnaissance, security assessment, and authorized testing.
-- **Web Network / DMZ:** Ubuntu Server hosting OWASP Juice Shop as the web application testing target.
+| Segment | Subnet | Role |
+| --- | --- | --- |
+| Penetration Testing LAN | 10.10.20.0/24 | Kali Linux assessment workstation |
+| Web LAN / DMZ | 10.10.30.0/24 | Ubuntu, Nginx, OWASP Juice Shop and staff portal |
+| Corporate LAN | 10.10.10.0/24 | Active Directory domain controller, member server and administrative workstations |
 
-**pfSense** acts as the firewall between network segments, providing a foundation for evaluating network isolation and access controls.
+![Original lab network topology](screenshots/Network_Diagram%20.png)
 
-> A network topology diagram will be added as the lab documentation develops.
-
-## What Has Been Accomplished
-
-### 1. Network Architecture
-
-- Designed the virtual network architecture in VirtualBox.
-- Established separate network segments for internal systems, penetration testing, and web services.
-- Deployed pfSense and configured its network interfaces.
-- Began establishing the foundation for controlled communication between network segments.
-
-### 2. Enterprise Windows Environment
-
-- Set up a Windows Server environment for Active Directory practice.
-- Prepared a Windows client as part of the internal enterprise network.
-- Worked on network connectivity between the Windows environment and the lab firewall.
-
-### 3. Web Server and Application
-
-- Set up an Ubuntu Server environment for hosting the web application.
-- Installed and configured OWASP Juice Shop as the intentionally vulnerable testing target.
-- Integrated the web application into the lab design to support realistic web-to-internal-network attack scenarios.
+The diagram represents the logical lab architecture, not independent proof of firewall enforcement.
 
 ## Project Objectives
 
-The lab is intended to explore how an assessment can progress from an exposed web application toward an enterprise network, while validating the security boundaries between systems.
+- Design and deploy an integrated, segmented enterprise lab.
+- Evaluate web application security and network isolation.
+- Assess directory identity, authentication and administrative tier boundaries.
+- Document validated weaknesses, observed impact and verification limitations.
+- Prioritize remediation and define defensive retesting objectives.
 
-Planned testing phases include:
+## Assessment Outcomes
 
-1. **Reconnaissance:** Identify exposed services, accessible assets, and potential entry points.
-2. **Enumeration:** Gather detailed information about discovered services and systems.
-3. **Vulnerability Assessment:** Identify and validate potential security weaknesses.
-4. **Exploitation:** Safely demonstrate vulnerabilities within the authorized lab.
-5. **Post-Exploitation:** Assess the access obtained and its security implications.
-6. **Privilege Escalation:** Investigate opportunities to obtain higher privileges.
-7. **Lateral Movement:** Evaluate whether access to one system could enable access to other internal systems.
-8. **Active Directory Assessment:** Investigate domain security, privilege relationships, misconfigurations, and potential attack paths.
-9. **Reporting and Remediation:** Document evidence, assess impact, and recommend appropriate mitigations.
+| Area | Result |
+| --- | --- |
+| Web application security | OS command injection was demonstrated in a diagnostic feature. The project participant reports that insecure file upload provided the initial reverse-shell access. |
+| Network security | Internal service reachability was documented. |
+| Active Directory security | Weak authentication settings, service-account exposure and delegated-access risks were identified. |
+| Administrative tiers | Higher-tier credential exposure and excessive privileged-service file permissions were documented. |
+| Domain impact | A domain-controller session and privileged test-account memberships were recorded. |
 
-These phases will be documented as they are performed and validated.
+The final report contains **13 assessment phases** and **seven rated findings**: one Critical, five High and one Informational. The project participant reports successful selective DCSync targeting two lab accounts. The supplied report does not independently verify replication or the provenance of the returned values.
 
 ## Technology Stack
 
 - **Virtualization:** Oracle VirtualBox
 - **Firewall:** pfSense
-- **Penetration Testing OS:** Kali Linux
-- **Server Environment:** Windows Server and Ubuntu Server
-- **Client Environment:** Windows client
-- **Web Application:** OWASP Juice Shop
-- **Core Focus Areas:** Web Application Security, Network Penetration Testing, Active Directory Security
+- **Assessment OS:** Kali Linux
+- **Server environment:** Windows Server and Ubuntu Server
+- **Web infrastructure:** Nginx, Docker, OWASP Juice Shop and staff portal
+- **Identity infrastructure:** Active Directory Domain Services
 
-## Documentation and Progress
+## Documentation
 
-This repository will evolve throughout the project and include:
+- [Assessment phases — 13 individual write-ups](docs/phases/README.md)
 
-- Network architecture and topology diagrams
-- Lab setup and configuration notes
-- Screenshots and technical evidence
-- Testing methodology and validated findings
-- Risk analysis and remediation recommendations
-- Progress updates for each assessment phase
+- **[Full technical assessment report (PDF)](docs/Enterprise_AD_Assessment_Public.pdf)** — 94 pages, including the original lab exhibits with external authorization material excluded.
+
+- [Network architecture and technical documentation](docs/README.md)
+- [Final assessment summary](docs/assessment-summary.md)
+- [Security findings and remediation](docs/security-findings.md)
+- [Network diagrams](diagrams/README.md)
+- [Lab setup screenshots](screenshots/README.md)
+- [Project status](PROJECT-STATUS.md)
 
 ## Disclaimer
 
-This environment is intended for educational purposes and authorized security testing only.
-
-Testing is conducted against systems within the controlled lab environment. Any techniques discussed are intended to support security validation, risk assessment, and defensive improvement.
-
-## Project Status
-
-**Status:** In Progress
-
-The lab foundation is being developed, with upcoming work focused on validating the environment, conducting web application assessments, evaluating network boundaries, and progressing toward Active Directory penetration testing.
+This project was conducted in an isolated, authorized educational lab. The public repository focuses on validated observations and defensive recommendations. The accompanying report documents an intentionally vulnerable virtual lab; external cloud authorization material has been excluded from the publication copy.
