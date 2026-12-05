@@ -2,6 +2,8 @@
 
 ## Documentation index
 
+- **[Full technical assessment report (PDF)](Enterprise_AD_Assessment_Public.pdf)**
+
 - [Final assessment summary](assessment-summary.md)
 - [Security findings and remediation](security-findings.md)
 - [Project status](../PROJECT-STATUS.md)
@@ -40,4 +42,4 @@ The corporate directory uses the isolated lab domain org.local. The logical diag
 
 The final report covers web application security, internal network reachability, directory identity and authentication, and Windows privilege and tier isolation. Observed connectivity is specific to the test position, destination, protocol and time.
 
-The original assessment evidence is retained separately. This public documentation provides a summary of findings and recommended remediation without publishing sensitive raw evidence.
+The publication copy of the assessment report includes lab exhibits and excludes selected external cloud authorization material. The original unredacted report is retained separately.
