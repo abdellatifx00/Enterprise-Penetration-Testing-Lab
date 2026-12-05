@@ -29,6 +29,8 @@
 
 ## Final deliverables
 
+- [x] Document all thirteen assessment phases individually ([phase index](docs/phases/README.md)).
+
 - [x] Produce final technical assessment report with evidence and limitations.
 - [x] Upload the [publication copy of the report](docs/Enterprise_AD_Assessment_Public.pdf) to the documentation branch.
 - [x] Publish a portfolio-oriented assessment summary and rated findings.
