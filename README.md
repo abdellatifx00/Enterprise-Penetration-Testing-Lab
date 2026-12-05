@@ -40,7 +40,7 @@ The diagram represents the logical lab architecture, not independent proof of fi
 | Administrative tiers | Higher-tier credential exposure and excessive privileged-service file permissions were documented. |
 | Domain impact | A domain-controller session and privileged test-account memberships were recorded. |
 
-The final report contains **13 assessment phases** and **seven rated findings**: one Critical, five High and one Informational. Active Directory secret replication (DCSync) was not independently verified by the supplied test evidence.
+The final report contains **13 assessment phases** and **seven rated findings**: one Critical, five High and one Informational. The project participant reports successful selective DCSync targeting two lab accounts. The supplied report does not independently verify replication or the provenance of the returned values.
 
 ## Technology Stack
 
