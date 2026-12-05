@@ -14,7 +14,7 @@ An evidence-led methodology distinguished directly observed results, reported ev
 
 | Area | Observed result | Evidence references |
 | --- | --- | --- |
-| Public web services | Diagnostic input reached operating-system command execution; a separate web-origin session was observed. | E181–E189 |
+| Public web services | Diagnostic input demonstrated OS command execution. Insecure file upload was the participant-reported initial access vector; a web-origin reverse shell was recorded. | E181–E189 |
 | Network boundaries | Internal service reachability was observed under the tested network conditions. | E073, E113, E143 |
 | Identity and authentication | Account exposure, weak authentication settings, and access to internal documents were documented. | E001, E003–E006, E055, E062, E063 |
 | Service identities | Weak service credentials and unnecessary interactive access increased risk. | E148, E150–E153, E200–E205 |
@@ -31,7 +31,7 @@ See [Security findings and remediation](security-findings.md) for the seven rate
 
 ## Verification limits
 
-- The recorded shell and selected attachment do not independently establish which upload handler caused execution.
+- The project participant clarified that insecure file upload, rather than the diagnostic command injection, provided the initial reverse shell. The original captures do not independently establish the causal link.
 - Network observations establish reachability for tested services, not the exact historical firewall-rule decisions.
 - A domain-controller session and privileged group membership are documented, but the credential provenance for the successful session is unverified.
 - The service test source used fixed output values; its output does not independently demonstrate DCSync or extraction of directory secrets.
