@@ -1,46 +1,40 @@
-
 # Project Status
 
-## Completed
+**Assessment completed — December 2026.** Remediation implementation and retesting are not confirmed.
 
-- [x] Designed the virtual network architecture.
-- [x] Deployed pfSense and configured the lab network interfaces.
-- [x] Established the Windows Server and Windows client lab environment.
-- [x] Created project documentation and a network topology diagram.
+## Lab deployment
 
-## In Progress
-
-- [ ] Complete and validate the Ubuntu web server deployment.
-- [ ] Deploy and verify OWASP Juice Shop.
-- [ ] Validate network connectivity and firewall segmentation.
+- [x] Design virtual network architecture.
+- [x] Deploy pfSense and configure network interfaces.
+- [x] Establish Windows Server, Active Directory and client environment.
+- [x] Deploy Ubuntu web infrastructure and OWASP Juice Shop.
+- [x] Document the logical network topology.
 
 ## Phase 1: Web Application Penetration Testing
 
-**Objective:** Assess the exposed web application and investigate whether a vulnerability could provide an initial foothold on the web server.
+- [x] Assess exposed web services and application inputs.
+- [x] Document demonstrated operating-system command execution.
+- [x] Record web-origin access and its evidence limitations.
+- [x] Document findings, impact and remediation recommendations.
 
-- [ ] Perform reconnaissance and service enumeration.
-- [ ] Identify and validate web application vulnerabilities.
-- [ ] Conduct controlled exploitation within the lab.
-- [ ] Assess the access and privileges obtained.
-- [ ] Document findings, impact, and remediation.
+## Phase 2: Internal Network and Active Directory Assessment
 
-## Phase 2: Internal Network Pivoting & Active Directory Assessment
+- [x] Assess internal service reachability and network boundaries.
+- [x] Evaluate directory identity, authentication and service-account configuration.
+- [x] Assess delegation and administrative tier isolation.
+- [x] Document privileged-service integrity weaknesses.
+- [x] Record domain-controller access and privileged test-account membership.
+- [ ] Independently verify Active Directory secret replication (DCSync).
+- [ ] Independently verify protected-object security descriptor propagation.
 
-**Objective:** Starting from the web server foothold, assess whether the network architecture or security misconfigurations could allow access to internal systems, then evaluate the security of the Active Directory environment.
+## Final deliverables
 
-- [ ] Assess connectivity and access from the web server to internal network segments.
-- [ ] Enumerate reachable internal hosts and services.
-- [ ] Evaluate potential pivoting and lateral movement paths.
-- [ ] Assess Active Directory security, domain configurations, and privilege relationships.
-- [ ] Investigate privilege escalation opportunities within the authorized lab.
-- [ ] Document attack paths, potential impact, and remediation recommendations.
+- [x] Produce final technical assessment report with evidence and limitations.
+- [x] Publish a portfolio-oriented assessment summary and rated findings.
+- [x] Document remediation priorities and verification checks.
+- [ ] Review and sanitize additional screenshots before public release.
+- [ ] Implement recommended remediation and document retest results.
 
-## Final Deliverables
+## Update policy
 
-- [ ] Document the methodology and evidence for both phases.
-- [ ] Produce a technical report with validated findings and remediation guidance.
-- [ ] Update the network architecture and project documentation based on test results.
-
-## Update Policy
-
-Tasks will be marked complete only after implementation or testing has been verified. Potential attack paths will be distinguished from successfully demonstrated ones.
+Tasks are marked complete only when supported by the project report. Potential risks and unverified claims are distinguished from demonstrated outcomes. The original report remains private pending sanitization.
